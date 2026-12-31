@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Daily Tasks</title>
+    <!-- Uncomment the line below when starting Part 2 -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>My Daily Tasks</h1>
+            <p>Organize and track your daily activities efficiently</p>
+        </header>
+
+        <main>
+            <!-- Task Input Form -->
+            <section class="task-form-section" aria-label="Add New Task">
+                <form class="task-form" action="#">
+                    <input type="text" id="task-title" placeholder="Enter task title..." required>
+                    <input type="date" id="task-date" required>
+                    <select id="task-priority" aria-label="Task Priority">
+                        <option value="low">Low Priority</option>
+                        <option value="medium" selected>Medium Priority</option>
+                        <option value="high">High Priority</option>
+                    </select>
+                    <button type="submit" class="btn-add">Add Task</button>
+                </form>
+            </section>
+
+            <!-- Filter Buttons -->
+            <section class="filter-section" aria-label="Filter Tasks">
+                <button type="button" class="filter-btn active">All</button>
+                <button type="button" class="filter-btn">Active</button>
+                <button type="button" class="filter-btn">Completed</button>
+            </section>
+
+            <!-- Task List -->
+            <section class="task-list-section" aria-label="Task List">
+                <ul class="task-list">
+                    <!-- Task 1 (Completed) -->
+                    <li class="task-item completed">
+                        <div class="task-info">
+                            <input type="checkbox" checked aria-label="Mark task as complete">
+                            <div class="task-details">
+                                <span class="task-title">Complete DigiSkills MERN HTML Assignment</span>
+                                <div class="task-meta">
+                                    <span class="priority high">High</span>
+                                    <span class="due-date">Due: 2027-01-02</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="task-actions">
+                            <button type="button" class="btn-edit">Edit</button>
+                            <button type="button" class="btn-delete">Delete</button>
+                        </div>
+                    </li>
+
+                    <!-- Task 2 -->
+                    <li class="task-item">
+                        <div class="task-info">
+                            <input type="checkbox" aria-label="Mark task as complete">
+                            <div class="task-details">
+                                <span class="task-title">Prepare CSS Responsive Layout Notes</span>
+                                <div class="task-meta">
+                                    <span class="priority medium">Medium</span>
+                                    <span class="due-date">Due: 2027-01-03</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="task-actions">
+                            <button type="button" class="btn-edit">Edit</button>
+                            <button type="button" class="btn-delete">Delete</button>
+                        </div>
+                    </li>
+
+                    <!-- Task 3 -->
+                    <li class="task-item">
+                        <div class="task-info">
+                            <input type="checkbox" aria-label="Mark task as complete">
+                            <div class="task-details">
+                                <span class="task-title">Push Project Code to GitHub Repository</span>
+                                <div class="task-meta">
+                                    <span class="priority high">High</span>
+                                    <span class="due-date">Due: 2027-01-02</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="task-actions">
+                            <button type="button" class="btn-edit">Edit</button>
+                            <button type="button" class="btn-delete">Delete</button>
+                        </div>
+                    </li>
+
+                    <!-- Task 4 (Completed) -->
+                    <li class="task-item completed">
+                        <div class="task-info">
+                            <input type="checkbox" checked aria-label="Mark task as complete">
+                            <div class="task-details">
+                                <span class="task-title">Install VS Code Extensions and Git Bash</span>
+                                <div class="task-meta">
+                                    <span class="priority low">Low</span>
+                                    <span class="due-date">Due: 2026-12-30</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="task-actions">
+                            <button type="button" class="btn-edit">Edit</button>
+                            <button type="button" class="btn-delete">Delete</button>
+                        </div>
+                    </li>
+
+                    <!-- Task 5 -->
+                    <li class="task-item">
+                        <div class="task-info">
+                            <input type="checkbox" aria-label="Mark task as complete">
+                            <div class="task-details">
+                                <span class="task-title">Read JavaScript ES6 Documentation</span>
+                                <div class="task-meta">
+                                    <span class="priority low">Low</span>
+                                    <span class="due-date">Due: 2027-01-05</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="task-actions">
+                            <button type="button" class="btn-edit">Edit</button>
+                            <button type="button" class="btn-delete">Delete</button>
+                        </div>
+                    </li>
+                </ul>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2027 My Daily Tasks | DigiSkills MERN Exercise 1</p>
+        </footer>
+    </div>
+</body>
+</html>
